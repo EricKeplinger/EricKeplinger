@@ -20,11 +20,11 @@ Ich suche ein **Berufspraktikum in der Softwareentwicklung (Schwerpunkt Backend)
 | [Vier gewinnt](https://github.com/EricKeplinger/Connect_Four) | Browser-Spiel mit eigener Geschichte, MVC-Architektur und Kommunikation über Custom Events | JavaScript, HTML, CSS |
 | [HTML-Renderer](https://github.com/EricKeplinger/HTMLRenderer) | Klassenbibliothek, die HTML-Seiten als Objektbaum aufbaut und eingerückt ausgibt | Java, abstrakte Klassen, dynamische Bindung |
 | [Laborproben-Warteschlange](https://github.com/EricKeplinger/LabSamples) | Wachsende FIFO-Warteschlange, die abgelaufene Proben automatisch verwirft | Java, Vererbung, JUnit, Javadoc |
-| [Kinderdetektiv](https://github.com/EricKeplinger/Fake-News) | Lern-Webseite für Kinder zu Fake News und Cybermobbing (Teamprojekt) | JavaScript, HTML, CSS |
+| [Kinderdetektiv](https://github.com/EricKeplinger/Fake-News) | Lernspiel für Kinder zu Fake News um sie darüber aufzuklären, dass es immer wichtiger wird Informationen aus dem Internet zu überprüfen  (Teamprojekt) | JavaScript, HTML, CSS |
 
-In jedem README steht, was die Lehrveranstaltung vorgegeben hat und was ich selbst umgesetzt habe.
+In jedem Projekt bfindet sich ein README, welches erklärt, welcher Teil des Codes schon vorgegeben war und was davon ich selbst umgesetzt habe.
 
 ## Kontakt
 
-- E-Mail: DEINE-E-MAIL
-- LinkedIn: DEIN-LINKEDIN-LINK
+- E-Mail: eric.keplinger@gmx.at
+- LinkedIn: www.linkedin.com/in/eric-keplinger-a4bb90406
