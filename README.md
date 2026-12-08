@@ -1,15 +1,16 @@
 # Eric Keplinger
 
-Student im 3. Semester **Design of Digital Products** an der FH Hagenberg. Am liebsten programmiere ich objektorientiert in **Java**.
+25 Jahre alt
+Student im 3. Semester **Design of Digital Products** an der FH Hagenberg.
 
 Ich suche ein **Berufspraktikum in der Softwareentwicklung (Schwerpunkt Backend)** im Wintersemester 2027/28.
 
-## Was ich bisher kann
+## Meine Skills
 
 - **Java:** Klassen und Datenkapselung, Vererbung, abstrakte Klassen und dynamische Bindung, Interfaces, Exceptions, Generics, Iteratoren, eigene Datenstrukturen (verkettete Listen, binärer Suchbaum, Warteschlange)
 - **Testen und Dokumentieren:** JUnit 5, Javadoc
-- **Web:** HTML, CSS, JavaScript (MVC, Custom Events)
-- **Werkzeuge:** Git, GitHub, IntelliJ IDEA
+- **Web:** HTML, CSS, JavaScript (MVC, Custom Events), TypeScript() 
+- **Werkzeuge:** Git, GitHub, IntelliJ IDEA, WebStorm
 
 ## Ausgewählte Projekte
 
