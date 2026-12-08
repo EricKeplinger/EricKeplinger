@@ -1,6 +1,7 @@
 # Eric Keplinger
 
 25 Jahre alt
+
 Student im 3. Semester **Design of Digital Products** an der FH Hagenberg.
 
 Ich suche ein **Berufspraktikum in der Softwareentwicklung (Schwerpunkt Backend)** im Wintersemester 2027/28.
